@@ -2,7 +2,7 @@
 
 The CoffeCord Installer allows you to install [CoffeCord, the cutest Discord Desktop client mod](https://github.com/CoffeCord/CoffeCord)
 
-![image](https://i.imgur.com/oHN41ss.png)
+![image](https://files.catbox.moe/57u15a.png)
 
 ## Usage
 
